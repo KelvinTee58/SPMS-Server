@@ -5,16 +5,19 @@ spring:
       # todo 请注意 生产环境一定要修改为none或者validate
       ddl-auto: create-drop
   datasource:
-    url: jdbc:mysql://localhost:3306/spms?allowPublicKeyRetrieval=true&serverTimezone=UTC&useUnicode=true&characterEncoding=utf8&useSSL=false
+  #   url: jdbc:mysql://localhost:3306/spms?allowPublicKeyRetrieval=true&serverTimezone=UTC&useUnicode=true&characterEncoding=utf8&useSSL=false
+  #   username: spms
+  #   password: spms
+    url: jdbc:mysql://mysql:3306/spms?allowPublicKeyRetrieval=true&serverTimezone=UTC&useUnicode=true&characterEncoding=utf8&useSSL=false
     username: spms
-    password: spms
+    password: SpmsPwd@2025
   data:
     redis:
       host: localhost
       port: 6379
       database: 5
-app:
-  loginUrl: "https://demo.spms.work/login"
-  authorize-url: "https://demo.spms.work/authorize"
-  upload-platform: local
-  upload-directory: /home/upload
+# app:
+#   loginUrl: "https://demo.spms.work/login"
+#   authorize-url: "https://demo.spms.work/authorize"
+#   upload-platform: local
+#   upload-directory: /home/upload
